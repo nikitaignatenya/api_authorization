@@ -1,0 +1,29 @@
+{
+  "name": "hope",
+  "version": "1.0.0",
+  "description": "",
+  "homepage": "https://github.com/nikitaignatenya/api_authorization#readme",
+  "bugs": {
+    "url": "https://github.com/nikitaignatenya/api_authorization/issues"
+  },
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/nikitaignatenya/api_authorization.git"
+  },
+  "license": "ISC",
+  "author": "",
+  "type": "commonjs",
+  "main": "index.js",
+  "scripts": {
+    "format": "prettier --write ."
+  },
+  "dependencies": {
+    "bcrypt": "^6.0.0",
+    "body-parser": "^2.2.2",
+    "cors": "^2.8.6",
+    "express": "^5.2.1",
+    "nodemon": "^3.1.11",
+    "pg": "^8.17.2",
+    "prettier": "^3.8.1"
+  }
+}
